@@ -13,3 +13,7 @@ The whole project was initially inspired by the idea of having a portable textpa
 We use IRC to chat - and a mailing list for discussion:
 * IRC: Freenode #serviette irc://chat.freenode.net/serviette
 * MAIL: serviette-list@guckes.net (http://mailman.guckes.net/mailman/listinfo/serviette-list-guckes.net -  nb: the archive is OPEN)
+
+# Further Reading
+* [Hardware] (https://github.com/serviette/serviette/wiki/Hardware/)
+* [Software] (https://github.com/serviette/serviette/wiki/Software/)
