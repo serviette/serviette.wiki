@@ -56,5 +56,5 @@ Approx. 66 EUR
 Similar approach as Serviette, but cheaper TP-Link Router hardware. Supports other hardware as well.
 
 ## Links
-http://piratebox.cc/
-http://piratebox.cc/openwrt:diy
+* http://piratebox.cc/
+* http://piratebox.cc/openwrt:diy
