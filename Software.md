@@ -1,14 +1,15 @@
 Must have services on the machine:
 
-* [OK] (S)FTP (explain the cleartext part of the protocol)
+* [OK] FTP/SFTP (explain the cleartext part of the protocol)
 * [OK] SharingIsCaring 
 * [OK] IRC
 * [OK] Jabber
 * [OK] TextPads
 * [TODO] Discover
-* [OK]SSH
+* [OK] SSH
 
 Nice to have:
+* [TODO] Self Service Portal
 * [TODO] BitTorrent
 * [OK] Email
 * [OK] Keyserver
@@ -20,6 +21,10 @@ Nice to have:
 * [TODO] OpenSlides 
 * [TODO] rsync + pyinotify
 * [TODO] dc++
+
+# Self Service Software
+Use a database to manage logins for all services, maybe local accounts are already sufficient. 
+* http://en.wikipedia.org/wiki/Self-service_software
 
 # FTP
 * vsftpd: http://vsftpd.beasts.org
