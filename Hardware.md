@@ -36,7 +36,18 @@ Currently Serviette is being developed and tested on a Odroid-u3. First test sho
 Tests showed that it has not enough CPU/RAM to run an Etherpad.
 
 # RaspberryPi 2
-To be tested. Volunteers?
+Etherpad-lite seems usable, further testing is needed (>2 concurrent users).
+
+## Links
+* OS: https://images.collabora.co.uk/rpi2/jessie-rpi2-20150202.img.gz
+* Install script: https://raw.githubusercontent.com/chbw/serviette/rpi2/serviette.sh
+
+## Costs
+* Board: 33,2 EUR http://at.rs-online.com/web/p/entwicklungskits-prozessor-mikrocontroller/8326274/
+* SD-Card: ~10 EUR
+* WIFI-Adapter: ~10 EUR
+* Case: <10 EUR
+* Power Supply: ~10 EUR
 
 # Radxa Rock
 ## Links and Costs
