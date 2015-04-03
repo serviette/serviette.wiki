@@ -1,5 +1,4 @@
 Must have services on the machine:
-
 * [OK] HostAPd
 * [OK] DNSmasq
 * [OK] Webserver
@@ -12,13 +11,15 @@ Must have services on the machine:
 * [OK] SSH
 
 Nice to have:
+* [OK] Email
+* [OK] Keyserver
+* [OK] Wiki
+* [OK] IRC<>IM Gateway
+* [OK] VoIP Server
 * [TODO] Self Service Portal
 * [TODO] BitTorrent
 * [TODO] Discover
-* [OK] Email
-* [OK] Keyserver
 * [TODO] SMB?
-* [OK] Wiki
 * [TODO] OpenSlides 
 * [TODO] rsync + pyinotify
 * [TODO] dc++
@@ -58,6 +59,12 @@ Use a database to manage logins for all services, maybe local accounts are alrea
 
 # Stack / Containers
 * Docker (probably not enough filestorage and computing power)
+
+# IRC<>IM Gateway
+* BitlBee: http://www.bitlbee.org/
+
+# VoIP server
+* GNU SIP Witch:  https://www.gnu.org/software/sipwitch/
 
 # Email
 * Exim:
