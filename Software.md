@@ -9,6 +9,7 @@ Must have services on the machine:
 * [OK] TextPads
 * [OK] Open-Source Pastebin Software 
 * [OK] SSH
+* [TODO] Doodle-like scheduling
 
 Nice to have:
 * [OK] Email
