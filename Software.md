@@ -1,23 +1,24 @@
 Must have services on the machine:
 
+* [OK] HostAPd
+* [OK] DNSmasq
+* [OK] Webserver
 * [OK] FTP/SFTP (explain the cleartext part of the protocol)
 * [OK] SharingIsCaring 
 * [OK] IRC
 * [OK] Jabber
 * [OK] TextPads
-* [TODO] Discover
+* [OK] Open-Source Pastebin Software 
 * [OK] SSH
 
 Nice to have:
 * [TODO] Self Service Portal
 * [TODO] BitTorrent
+* [TODO] Discover
 * [OK] Email
 * [OK] Keyserver
-* [OK] Webserver
 * [TODO] SMB?
 * [OK] Wiki
-* [OK] HostAPd
-* [OK] DNSmasq
 * [TODO] OpenSlides 
 * [TODO] rsync + pyinotify
 * [TODO] dc++
@@ -35,6 +36,9 @@ Use a database to manage logins for all services, maybe local accounts are alrea
 
 # Jabber
 * Prosody: http://Prosody.im
+
+# Open-Source Pastebin Software 
+* Haste-Server:  https://github.com/seejohnrun/haste-server
 
 # TextPads
 * EtherPad-Lite:  https://github.com/ether/etherpad-lite
